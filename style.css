@@ -1,0 +1,94 @@
+body {
+    background: #6b146e;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.conteudo {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.conteudo-titulo {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.conteudo-senha {
+    background: #c443bd;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+#campo-senha {
+    width: 100%;
+    font-size: 30px;
+    padding: 10px;
+    border: none;
+}
+
+.parametro {
+    background: #c95dc9;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.parametro-coluna__senha {
+    display: flex;
+    gap: 30px;
+}
+
+.parametro-senha {
+    flex: 1;
+}
+
+.parametro-senha-botoes {
+    display: flex;
+    align-items: center;
+}
+
+.parametro-senha__botao {
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.parametro-senha__texto {
+    margin: 0 15px;
+    font-size: 25px;
+}
+
+.barra {
+    width: 100%;
+    height: 30px;
+    background: #8a3a8d;
+}
+
+.forca {
+    height: 30px;
+    margin-top: -30px;
+}
+
+.fraca {
+    width: 25%;
+    background: red;
+}
+
+.media {
+    width: 50%;
+    background: orange;
+}
+
+.forte {
+    width: 100%;
+    background: limegreen;
+}
+
+.parametro-senha-textos {
+    display: flex;
+    justify-content: space-between;
+}
+
+.entropia {
+    margin-top: 10px;
+}
